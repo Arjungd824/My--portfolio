@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arjun GD | Portfolio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #0f172a;
+            color: #e5e7eb;
+        }
+
+        header {
+            background: linear-gradient(to right, #020617, #1e293b);
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: #e5e7eb;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 15px;
+            padding-bottom: 4px;
+        }
+
+        nav a.active {
+            border-bottom: 2px solid #38bdf8;
+        }
+
+        .hero {
+            background: linear-gradient(to right, #020617, #1e293b);
+            padding: 70px 30px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            margin-bottom: 10px;
+            color: #38bdf8;
+            font-size: 34px;
+        }
+
+        .hero p {
+            color: #cbd5f5;
+            font-size: 16px;
+        }
+
+        section {
+            padding: 50px 30px;
+            width: 100%;
+        }
+
+        section h2 {
+            margin-bottom: 30px;
+            color: #38bdf8;
+            text-align: center;
+        }
+
+        .about-box {
+            background: #020617;
+            padding: 30px;
+            border-radius: 14px;
+            display: flex;
+            gap: 30px;
+            align-items: center;
+            justify-content: flex-start;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+        }
+
+        .about-box img {
+            width: 150px;
+            height: 150px;
+            border-radius: 14px;
+            object-fit: cover;
+            border: 4px solid #38bdf8;
+        }
+
+        .about-box p {
+            line-height: 1.7;
+            margin: 10px 0;
+            max-width: 500px;
+        }
+
+        .edu-container {
+            display: flex;
+            gap: 25px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .edu-card {
+            background: linear-gradient(to bottom right, #1e293b, #020617);
+            padding: 22px;
+            border-radius: 14px;
+            width: 280px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+
+        .edu-card h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .skills {
+            display: flex;
+            gap: 18px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .skill {
+            background: linear-gradient(to right, #6366f1, #06b6d4);
+            color: #fff;
+            padding: 14px 26px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .skill:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 22px rgba(0,0,0,0.5);
+        }
+
+        footer {
+            background: linear-gradient(to right, #020617, #1e293b);
+            color: #cbd5f5;
+            text-align: center;
+            padding: 22px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Arjun GD</h2>
+    <nav>
+        <a href="#about" class="active" onclick="setActive(this)">About</a>
+        <a href="#education" onclick="setActive(this)">Education</a>
+        <a href="#skills" onclick="setActive(this)">Skills</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Hello, I'm Arjun</h1>
+    <p>Computer Science Student | Web Development Enthusiast</p>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="about-box">
+        <img src="Arjun.png" alt="Arjun GD">
+        <div>
+            <p>
+                My name is Arjun GD. I am a Computer Science student with a strong interest in web development.
+                I enjoy singing, playing games, travelling, and solving mathematics problems.
+            </p>
+            <p>
+                Email: arjungd.2004@gmail.com<br>
+                Phone: 6363502406
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <div class="edu-container">
+        <div class="edu-card">
+            <h3>Degree</h3>
+            <p>B.E. in Computer Science</p>
+            <p>Rajeev Institute of Technology, Hassan</p>
+        </div>
+        <div class="edu-card">
+            <h3>PUC</h3>
+            <p>HKS PU College</p>
+        </div>
+        <div class="edu-card">
+            <h3>SSLC</h3>
+            <p>HKS International School, Hassan</p>
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+        <div class="skill" onclick="showSkillLevel('HTML', 'Good')">HTML</div>
+        <div class="skill" onclick="showSkillLevel('CSS', 'Good')">CSS</div>
+        <div class="skill" onclick="showSkillLevel('Python', 'Beginner')">Python</div>
+        <div class="skill" onclick="showSkillLevel('Tricentis Tosca', 'Beginner')">Tricentis Tosca</div>
+        <div class="skill" onclick="showSkillLevel('AWS', 'Basic')">Basic AWS</div>
+        <div class="skill" onclick="showSkillLevel('Canva', 'Good')">Canva</div>
+        <div class="skill" onclick="showSkillLevel('Video Editing', 'Good')">Video Editing</div>
+        <div class="skill" onclick="showSkillLevel('Graphic Designing', 'Beginner')">Graphic Designing</div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Arjun GD | Portfolio</p>
+</footer>
+
+<script>
+    function showSkillLevel(skill, level) {
+        alert(skill + " skill level: " + level);
+    }
+
+    function setActive(element) {
+        let links = document.querySelectorAll("nav a");
+        links.forEach(link => link.classList.remove("active"));
+        element.classList.add("active");
+    }
+</script>
+
+</body>
+</html>
